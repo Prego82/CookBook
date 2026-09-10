@@ -15,16 +15,16 @@ tags: ["dessert", "gluten-free", "almond", "citrus"]
 - **250 g** mandulaliszt (finomra őrölt, nem zsírtalanított)
 - **150 g** kristálycukor vagy porcukor
 - **2 db** tojásfehérje (M-es, kb. 60-65 g)
-- **1 db** kezeletlen citrom reszelt héja
-- **15-20 ml** friss citromlé
-- **2.5 ml** mandulakivonat
+- **1 db** egész bio citrom reszelt héja
+- **15 ml** friss citromlé (1 evőkanál)
+- **15 ml** vaníliakivonat (1 evőkanál)
 - **1 csipet** só
 - **Forgatáshoz**: 20 g kristálycukor, 50 g porcukor
 
 ### Elkészítés
 1. A mandulalisztet, cukrot, sót és citromhéjat keverd össze egy tálban.
 2. A tojásfehérjéket a citromlével verd fel lágy habbá (nem kőkeményre).
-3. Forgasd a habot és mandulakivonatot a szárazanyaghoz; formázz sűrű marcipánmasszát.
+3. Forgasd a habot és vaníliakivonatot a szárazanyaghoz; formázz sűrű marcipánmasszát.
 4. Mérj ki pontosan 20-22 g-os adagokat, sodorj golyókat belőlük.
 5. Görgesd először kristálycukorba, majd vastagon porcukorba.
 6. Helyezd sütőpapírral bélelt tepsire, tetejüket lapítsd le finoman.
