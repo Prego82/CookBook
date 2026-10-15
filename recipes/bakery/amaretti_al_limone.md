@@ -24,7 +24,7 @@ tags: ["dessert", "gluten-free", "almond", "citrus"]
 ### Elkészítés
 1. A mandulalisztet, cukrot, sót és citromhéjat keverd össze egy tálban.
 2. A tojásfehérjéket a citromlével verd fel lágy habbá (nem kőkeményre).
-3. Forgasd a habot és vaníliakivonatot a szárazanyaghoz; formázz sűrű marcipánmasszát.
+3. Forgasd a habot és a vaníliakivonatot a szárazanyaghoz; formázz sűrű marcipánmasszát.
 4. Mérj ki pontosan 20-22 g-os adagokat, sodorj golyókat belőlük.
 5. Görgesd először kristálycukorba, majd vastagon porcukorba.
 6. Helyezd sütőpapírral bélelt tepsire, tetejüket lapítsd le finoman.
