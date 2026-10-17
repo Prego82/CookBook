@@ -25,7 +25,7 @@ A `bolognai_szosz.md` (4 órás, tested: true) mellett álló, kipróbálatlan v
 - **236 ml** tej
 - olívaolaj, a pancetta zsírja mellé, szükség szerint (mennyiség nincs rögzítve)
 - marhaalaplé, meleg, szükség szerint (mennyiség nincs rögzítve)
-- só, ízlés szerint, a végén
+- **1 evőkanál (15 ml)** só, ezzel indult a főzés (a felhasználó adata), a további sózás ízlés szerint, a végén
 - babérlevél (opcionális, a felhasználó döntése)
 
 ### Elkészítés (Electrolux EKI54950OX)
