@@ -11,16 +11,16 @@ tested: false
 tags: ["sauce", "pasta", "beef", "pork", "slow-cook", "pancetta"]
 ---
 
-A `bolognai_szosz.md` (4 órás, tested: true) mellett álló, kipróbálatlan változat. A hús kiszerelés szerint 500 g sertés + 400 g marha, a pancetta pörcét a főzés végén teszi vissza (lásd `graveyard/bolognai_pancetta_megegett.md`).
+A `bolognai_szosz.md` (4 órás, tested: true) mellett álló, kipróbálatlan változat. A hús kiszerelés szerint 500 g sertés + 800 g marha, a pancetta pörcét a főzés végén teszi vissza (lásd `graveyard/bolognai_pancetta_megegett.md`).
 
 ### Hozzávalók
 - **250 g** kockázott pancetta
 - **500 g** sertés darálthús
-- **400 g** marha darálthús
+- **800 g** marha darálthús
 - **500 g** sofritto (zeller-hagyma-répa keverék)
 - **150 g** sűrített paradicsom
-- **400 g** hámozott (aprított) paradicsom
-- **1 l** passata
+- **800 g** hámozott (aprított) paradicsom
+- **1400 g** passata (kb. 1,3 l, a sűrűségétől függően)
 - **236 ml** vörösbor (adagonkénti deglazírozáshoz használható, a felosztás nincs rögzítve)
 - **236 ml** tej
 - olívaolaj, a pancetta zsírja mellé, szükség szerint (mennyiség nincs rögzítve)
