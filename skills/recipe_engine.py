@@ -13,14 +13,14 @@ def load_recipe(name_query: str) -> Dict[str, Any]:
     """Betölt egy pontos receptet a repóból. Hallucináció kizárva."""
     clean_query = name_query.lower().replace(" ", "_")
     matched_files = glob.glob(f"{RECIPES_DIR}/**/{clean_query}*.md", recursive=True)
-    
+
     if not matched_files:
         return {
             "status": "NOT_FOUND",
             "message": f"Nincs pontos találat erre a névre: '{name_query}'. Ne találj ki arányokat!",
             "content": None
         }
-    
+
     with open(matched_files[0], "r", encoding="utf-8") as f:
         return {
             "status": "SUCCESS",
@@ -33,7 +33,7 @@ def save_recipe(filename: str, subfolder: str, markdown_content: str) -> Dict[st
     target_dir = os.path.join(RECIPES_DIR, subfolder)
     os.makedirs(target_dir, exist_ok=True)
     target_path = os.path.join(target_dir, f"{filename}.md")
-    
+
     with open(target_path, "w", encoding="utf-8") as f:
         f.write(markdown_content)
     return {"status": "SAVED", "path": target_path}
