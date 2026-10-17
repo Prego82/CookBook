@@ -17,7 +17,7 @@ A `bolognai_szosz.md` (4 órás, tested: true) mellett álló, kipróbálatlan v
 - **250 g** kockázott pancetta
 - **500 g** sertés darálthús
 - **800 g** marha darálthús
-- **500 g** sofritto (zeller-hagyma-répa keverék)
+- **700 g** sofritto (zeller-hagyma-répa keverék)
 - **150 g** sűrített paradicsom
 - **800 g** hámozott (aprított) paradicsom
 - **1400 g** passata (kb. 1,3 l, a sűrűségétől függően)
