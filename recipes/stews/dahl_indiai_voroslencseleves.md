@@ -32,7 +32,7 @@ A forrás csak amerikai mértékegységeket ad, a súlyok és térfogatok átvá
 - **0,25 ml** őrölt szegfűszeg (a forrás kis csipetet ír)
 - **kb. 300 g** (1,5 csésze) vörös lencse, átöblítve és lecsepegtetve
 - **2 db** paradicsom, kockázva
-- **kb. 950 ml** (4 csésze) csirke- vagy zöldségalaplé
+- **kb. 950 ml** (4 csésze) tisztított csapvíz (a forrás csirke- vagy zöldségalaplét ír)
 - **10 ml** só (a forrás 1 teáskanál = 5 ml, a felhasználó kérésére duplázva), ízlés szerint további
 - **1 db** lime leve
 - friss koriander, tálaláshoz
@@ -44,10 +44,11 @@ Az indukciós fokozatok javaslatok a hardverprofil alapján, nem igazolt érték
 2. **Aromák (6–7-es fokozat, kb. 20 másodperc):** Add hozzá a chilit, a fokhagymát és a gyömbért.
 3. **Hagyma (5–6-os fokozat, 5–7 perc):** Pirítsd puhára, enyhén karamellizálódva.
 4. **Fűszerek (5-ös fokozat, 1 perc):** Add hozzá az összes fűszert, és pirítsd egy percig.
-5. **Főzés (felforrásig 6-os, utána 3–4-es fokozat, fedővel, kb. 20 perc):** Add hozzá a lencsét, a paradicsomot, az alaplét és a sót. Időnként keverd meg. Akkor kész, ha a lencse megfőtt és a leves besűrűsödött.
+5. **Főzés (felforrásig 6-os, utána 3–4-es fokozat, fedővel, kb. 20 perc):** Add hozzá a lencsét, a paradicsomot, a vizet és a sót. Időnként keverd meg. Akkor kész, ha a lencse megfőtt és a leves besűrűsödött.
 6. **Tálalás (lehúzva a tűzről):** Fokozatosan csorgasd bele a lime levét ízlés szerint, sózd, és szórd meg korianderrel.
 
 ### Megjegyzés
 - Recept forrása: Daring Gourmet, Masoor Dal. A mennyiségek a forrás amerikai mértékegységeiből átváltva, a felhasználó még nem főzte meg.
 - Tálalási javaslat a forrásban: naan, roti vagy chapati.
+- A felhasználó alaplé helyett sima tisztított csapvízzel főzte, ezért a sót duplázta (10 ml).
 - A kardamom, a cayenne, a fahéj és a szegfűszeg mennyisége a felhasználó változata (őrölt zöld kardamom és cayenne van otthon), becsült érték, nem a forrás szerint. Első főzésnél kóstold, és szükség szerint igazíts.
