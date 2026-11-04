@@ -26,10 +26,10 @@ A forrás csak amerikai mértékegységeket ad, a súlyok és térfogatok átvá
 - **10 ml** őrölt koriander
 - **2,5 ml** kurkuma
 - **1,25 ml** asafoetida (hing)
-- **1 db** fekete kardamomhüvely
-- egy csipet kasmíri chilipor vagy cayenne-bors
-- egy kis csipet fahéj
-- egy kis csipet szegfűszeg
+- **1 ml** őrölt zöld kardamom (a forrás 1 db fekete kardamomhüvelyt ír)
+- **0,5 ml** cayenne-bors (a forrás egy csipet kasmíri chiliport vagy cayenne-borsot ír)
+- **0,5 ml** őrölt fahéj (a forrás kis csipetet ír)
+- **0,25 ml** őrölt szegfűszeg (a forrás kis csipetet ír)
 - **kb. 300 g** (1,5 csésze) vörös lencse, átöblítve és lecsepegtetve
 - **2 db** paradicsom, kockázva
 - **kb. 950 ml** (4 csésze) csirke- vagy zöldségalaplé
@@ -50,3 +50,4 @@ Az indukciós fokozatok javaslatok a hardverprofil alapján, nem igazolt érték
 ### Megjegyzés
 - Recept forrása: Daring Gourmet, Masoor Dal. A mennyiségek a forrás amerikai mértékegységeiből átváltva, a felhasználó még nem főzte meg.
 - Tálalási javaslat a forrásban: naan, roti vagy chapati.
+- A kardamom, a cayenne, a fahéj és a szegfűszeg mennyisége a felhasználó változata (őrölt zöld kardamom és cayenne van otthon), becsült érték, nem a forrás szerint. Első főzésnél kóstold, és szükség szerint igazíts.
