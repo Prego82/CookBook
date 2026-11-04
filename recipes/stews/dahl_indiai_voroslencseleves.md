@@ -33,7 +33,7 @@ A forrás csak amerikai mértékegységeket ad, a súlyok és térfogatok átvá
 - **kb. 300 g** (1,5 csésze) vörös lencse, átöblítve és lecsepegtetve
 - **2 db** paradicsom, kockázva
 - **kb. 950 ml** (4 csésze) csirke- vagy zöldségalaplé
-- **5 ml** só, ízlés szerint további
+- **10 ml** só (a forrás 1 teáskanál = 5 ml, a felhasználó kérésére duplázva), ízlés szerint további
 - **1 db** lime leve
 - friss koriander, tálaláshoz
 
