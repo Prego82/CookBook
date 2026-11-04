@@ -15,17 +15,17 @@ source: "https://www.daringgourmet.com/wprm_print/masoor-dal-indian-red-lentils"
 Indiai vörös lencseleves (masoor dal), a fűszereket előbb olajban pirítva (tadka), majd a lencsével főzve.
 
 ### Hozzávalók (4 adag)
-A forrás csak amerikai mértékegységeket ad, a súlyok és térfogatok átváltott, közelítő értékek.
-- **15 ml** (1 evőkanál) olívaolaj
-- **1 teáskanál** köménymag
-- **1 teáskanál** sárga mustármag
-- **1,5 teáskanál** apróra vágott friss fokhagyma
-- **1 teáskanál** apróra vágott friss gyömbér
+A forrás csak amerikai mértékegységeket ad, a súlyok és térfogatok átváltott, közelítő értékek. A kanalas mennyiségek ml-ben (1 teáskanál = 5 ml, 1 evőkanál = 15 ml).
+- **15 ml** olívaolaj
+- **5 ml** köménymag
+- **5 ml** sárga mustármag
+- **7,5 ml** apróra vágott friss fokhagyma
+- **5 ml** apróra vágott friss gyömbér
 - **1–2 db** zöld vagy piros chili, apróra vágva (kevesebb csípősséghez a zöld, mag és belső rész nélkül)
 - **kb. 75 g** (½ csésze) apróra vágott hagyma
-- **2 teáskanál** őrölt koriander
-- **½ teáskanál** kurkuma
-- **¼ teáskanál** asafoetida (hing)
+- **10 ml** őrölt koriander
+- **2,5 ml** kurkuma
+- **1,25 ml** asafoetida (hing)
 - **1 db** fekete kardamomhüvely
 - egy csipet kasmíri chilipor vagy cayenne-bors
 - egy kis csipet fahéj
@@ -33,7 +33,7 @@ A forrás csak amerikai mértékegységeket ad, a súlyok és térfogatok átvá
 - **kb. 300 g** (1,5 csésze) vörös lencse, átöblítve és lecsepegtetve
 - **2 db** paradicsom, kockázva
 - **kb. 950 ml** (4 csésze) csirke- vagy zöldségalaplé
-- **1 teáskanál** só, ízlés szerint további
+- **5 ml** só, ízlés szerint további
 - **1 db** lime leve
 - friss koriander, tálaláshoz
 
