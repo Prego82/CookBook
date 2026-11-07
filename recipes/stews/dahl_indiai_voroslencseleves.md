@@ -7,7 +7,7 @@ appliances:
   - name: "Electrolux EKI54950OX"
     mode: "Indukció"
     temp_c: null
-tested: false
+tested: true
 tags: ["soup", "lentil", "indian", "dal", "vegetarian", "tadka"]
 source: "https://www.daringgourmet.com/wprm_print/masoor-dal-indian-red-lentils"
 ---
@@ -48,7 +48,7 @@ Az indukciós fokozatok javaslatok a hardverprofil alapján, nem igazolt érték
 6. **Tálalás (lehúzva a tűzről):** Fokozatosan csorgasd bele a lime levét ízlés szerint, sózd, és szórd meg korianderrel.
 
 ### Megjegyzés
-- Recept forrása: Daring Gourmet, Masoor Dal. A mennyiségek a forrás amerikai mértékegységeiből átváltva, a felhasználó még nem főzte meg.
+- Recept forrása: Daring Gourmet, Masoor Dal. A mennyiségek a forrás amerikai mértékegységeiből átváltva, a felhasználó megfőzte.
 - Tálalási javaslat a forrásban: naan, roti vagy chapati.
 - A felhasználó alaplé helyett sima tisztított csapvízzel főzte, ezért a sót duplázta (10 ml).
 - A kardamom, a cayenne, a fahéj és a szegfűszeg mennyisége a felhasználó változata (őrölt zöld kardamom és cayenne van otthon), becsült érték, nem a forrás szerint. Első főzésnél kóstold, és szükség szerint igazíts.
