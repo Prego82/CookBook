@@ -36,3 +36,8 @@ tags: ["soup", "potato", "sausage", "hungarian"]
 4. Add hozzá a felkockázott krumplit és a borsot, majd öntsd fel a 2,5 l vízzel (a krumpli áztatóvize is mehet bele). Főzd, amíg a krumpli megpuhul.
 5. Csorgasd bele a sóval és némi petrezselyemmel felvert tojást, majd tedd vissza a kolbászt. Forrald át 2–3 percig.
 6. A lisztet keverd simára a tejföllel (habarás), egy merőkanál forró levessel hígítva (hőkiegyenlítés) keverd a levesbe. Add hozzá az almaborecetet, majd szórd meg még petrezselyemmel.
+
+### Megjegyzés
+- Az almaborecet (1 dl), a só, a víz mennyisége és a bors (7 tekerés) a felhasználó kitapasztalt, saját ízlés szerinti mennyisége. A videó (https://youtu.be/S9mCytG-Gd8) ezeknél kevesebbet használ: 10–15 csepp ecetet, kb. egy pupos teáskanál sót (+ ízlés szerint), 2,1 l forralt vizet.
+- A kömény a videóban 2 csapott teáskanál, a fokhagyma a felhasználó szerint az utolsó 30 másodpercben kerül a zsiradékba.
+- Opcionális tálalás (a videóból): pirított kenyérkocka. Légkeveréses sütőben 230 °C-on kb. 12 percig, kevés olívaolajjal, petrezselyemmel és sóval megforgatva, és csak tálaláskor a levesre szórva, hogy ne ázzon el. A kenyér mennyisége nincs rögzítve. A kész levesre tejföl és még egy kis ecet is kerülhet.
