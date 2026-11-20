@@ -30,10 +30,9 @@ tags: ["soup", "potato", "sausage", "hungarian"]
 - **2,5 l** víz
 
 ### Elkészítés
-1. A vöröshagymát és fokhagymát apróra vágva a zsíron dinszteld meg.
-2. Add hozzá a felkockázott kolbászt, pirítsd meg röviden.
-3. Add hozzá a kockára vágott krumplit, a köményt és a babérlevelet, forgasd össze.
-4. Öntsd fel a 2,5 l vízzel, sózd (2 ek), borsozd, majd fedő alatt főzd, amíg a krumpli megpuhul.
-5. A tojásokat csipetnyi sóval keverd fel, és lassan, folyamatos keverés mellett csorgasd a forró levesbe, hogy laza tojáscsíkok/pelyhek alakuljanak ki.
-6. A lisztet keverd simára a tejföllel, majd hőkiegyenlítéssel (egy merőkanál forró levessel meghígítva) kevert be a levesbe a sűrítéshez.
-7. Az almaborecettel ízesítsd a végén, forrald össze még pár percig, majd szórd meg apróra vágott petrezselyemmel.
+1. A kolbászt a zsíron told ki, majd vedd ki az edényből.
+2. Hevítsd vissza a zsiradékot, tedd bele az egészköményt, és várd meg, amíg a pattogás abbamarad.
+3. A babérlevelet és a durvára vágott vöröshagymát tedd a zsiradékba, add hozzá a sót is. Az utolsó 30 másodpercben jön bele a fokhagyma.
+4. Add hozzá a felkockázott krumplit és a borsot, majd öntsd fel a 2,5 l vízzel (a krumpli áztatóvize is mehet bele). Főzd, amíg a krumpli megpuhul.
+5. Csorgasd bele a sóval és némi petrezselyemmel felvert tojást, majd tedd vissza a kolbászt. Forrald át 2–3 percig.
+6. A lisztet keverd simára a tejföllel (habarás), egy merőkanál forró levessel hígítva (hőkiegyenlítés) keverd a levesbe. Add hozzá az almaborecetet, majd szórd meg még petrezselyemmel.
