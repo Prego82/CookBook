@@ -28,10 +28,28 @@ tags: ["beef", "french", "slow-cook", "wine"]
 - **2 ek** cukor
 
 ### Elkészítés
-1. A marhahúst nagyobb kockákra vágva, adagokban, erős lángon kérgesítsd körbe egy nehéz öntöttvas edényben. Szedd ki a húst.
-2. A szalonnát pirítsd ropogósra, majd add hozzá a felaprított hagymát, sárgarépát, fokhagymát, dinszteld meg.
-3. Keverd hozzá a paradicsompürét, forgasd át pár percig.
-4. Tedd vissza a húst, öntsd fel a borral és a marhahúslével. Add hozzá a bouquet garni-t (a póréhagymalevélbe csomagolt, cérnával összekötött friss fűszereket).
-5. Fedő alatt, alacsony lángon párold, amíg a hús teljesen omlóssá válik (kb. 2,5-3 óra).
-6. Külön serpenyőben karamellizáld a gyöngyhagymát a cukorral, és pirítsd meg a gombát.
-7. A gombát és a gyöngyhagymát az utolsó fázisban keverd a raguhoz, a bouquet garni-t vedd ki, majd tálalás előtt szórd meg friss petrezselyemmel.
+A lépések alapja a felhasználó saját receptje. A (videó) jelölésű részek a French Guy Cooking „My Grandma's Beef Bourguignon" videójából és leírásából valók, a felhasználó kérésére beépítve.
+
+1. **Pác, opcionális (videó):** a húst 5–7 cm-es darabokra vágd (főzés közben összemegy), és tedd a felaprított hagymával és sárgarépával egy nagy edénybe. Öntsd rá a bort, és hagyd 1 órát állni (hűtőben, vagy hideg helyiségben szobahőmérsékleten).
+2. **Hús pirítása:** a pácolt húst szűrd le (a pác folyadékát tartsd meg, a lecsepegtetett zöldséget is), itasd szárazra, és sózd. Nagyobb kockákra vágva, adagokban, erős lángon kérgesítsd körbe egy nehéz öntöttvas edényben (a videóban olajon, a nagyi vajat is használt). Szedd ki a húst, a felesleges zsírt öntsd le, de a ragacsos, karamellizált részeket hagyd az edény alján.
+3. **Szalonna és zöldségek:** a szalonnát pirítsd ropogósra, majd add hozzá a felaprított hagymát, sárgarépát, fokhagymát, és dinszteld meg. A fokhagymát elég félig összetörni, nem kell pürésíteni, így a hosszú főzés alatt megszelídül (videó).
+4. **Paradicsompüré:** keverd hozzá, és forgasd át pár percig (ez adja a színt és az umamit).
+5. **Hús vissza, lisztezés (videó):** tedd vissza a húst, szórd meg egy púpos evőkanál liszttel (vagy 1 evőkanál kukoricakeményítővel fél pohár hideg vízben elkeverve), és kevergesd 1 percig. Ha krémesebb, sűrűbb szószt szeretnél, 2 evőkanál is lehet.
+6. **Felöntés:** öntsd fel a borral és a marhahúslével. Ha flambírozol (videó), ne hajolj fölé, ne a páraelszívó alatt tedd, és tartsd a távolságot. Forrald fel, és a habot rendszeresen szedd le.
+7. **Bouquet garni:** add hozzá a póréhagymalevélbe csomagolt, cérnával összekötött friss fűszereket (a videóban: 4 szál kakukkfű, 2–3 babérlevél, 1 póréhagymazöld, 1 zellerszár).
+8. **Hosszú főzés:** a hús legyen teljesen puha, omlós. Ha nem az, főzd tovább.
+   - **Főzőlapon:** alacsony lángon, fedő alatt, kb. 2,5–3 óra (a felhasználó gyakorlata). A videó szerint 4 óra alacsony hőn, az első 3 óra fedő alatt.
+   - **Sütőben (videó):** 200 °C-on 2 óra, ellenőrzés, majd újabb 2 óra. Az egy másik helyen elhangzó „4–6 óra" a videó szövegéből nem egyértelmű.
+9. **Köretek (videó):** az utolsó órában elkészítve.
+   - **Gyöngyhagyma:** tedd egy serpenyőbe egy gombnyi vajjal, 2 teáskanál (10 ml) cukorral, és annyi vízzel, hogy félig ellepje. Fedővel vagy közepén lyukas sütőpapírral lefedve 10–15 perc alatt puhul és karamellizálódik, amikor a víz elfő. Ha kés nélkül nem puha, adj hozzá vizet, és főzd tovább. Tedd félre.
+   - **Gomba:** negyedelve, félbevágva vagy egészben (ha kicsi), kevés marhahúslével lefedve kb. 5 perc.
+   - **Szalonna (videó variáció):** ha a szalonnát köretnek sütöd: kb. 2,5 × 0,6 cm-es csíkokra vágva, közepes lángon karamellizálásig, a zsírt öntsd le.
+10. **Befejezés (videó):** a köretek háromnegyedét add a raguhoz egy kocka étcsokoládéval, és főzzétek együtt 30 percig. A tányérokat a maradék köretekkel és friss kakukkfűvel díszítsd. A szósz legyen fényes. Ha nem az, húzd le a tűzről, és forgass bele néhány gombnyi hideg vajat, amíg elolvad.
+11. **Tálalás:** friss petrezselyemmel, kenyérrel.
+
+### Megjegyzés
+- **Elő- és utókészítés (videó):** a ragu előző nap is elkészíthető. Hűtsd gyorsan (például jeges vízzel teli mosogatóban), majd tedd hűtőbe, vagy fagyaszd adagolva.
+- **Eltérések a videó mennyiségeitől:** a videó 1,5–2 kg húst, 1 üveg (75 cl) bort, 1,5 l alaplét, 2 teáskanál cukrot a gyöngyhagymához és 2 teáskanál paradicsompürét ír. A felhasználó receptjében 2 kg hús, 2 üveg bor, 2 l húslé, 2 evőkanál cukor és 2 evőkanál paradicsompüré szerepel. Ezeket a hozzávalók listáján nem változtattam.
+- **Kakukkfű, petrezselyem, póréhagyma:** a mennyiségek a felhasználó bouquet garni-jában nincsenek rögzítve. A videóban 4 szál kakukkfű, 2–3 babérlevél, 1 póréhagymazöld és 1 zellerszár szerepel.
+- A videó többféle bort említ: ideálisan testes, olcsóbb, de nem rossz minőségű, például Rhône-völgyi.
+- Forrás: French Guy Cooking, „My Grandma's (Secret) Beef Bourguignon" videója és leírása.
