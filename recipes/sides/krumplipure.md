@@ -14,7 +14,7 @@ tags: ["potato", "side-dish"]
 ### Hozzávalók
 - **1 kg** fehér krumpli
 - **250 g** vaj
-- **30 ml** tej
+- **300 ml** tej
 - **1 ek** só
 
 ### Elkészítés
@@ -23,3 +23,7 @@ tags: ["potato", "side-dish"]
 3. Törd át krumplinyomón vagy passzírozón.
 4. Melegen keverd bele a vajat és a tejet, amíg selymes, krémes állagú nem lesz.
 5. Kóstold, szükség esetén igazíts a sózáson.
+
+### Megjegyzés
+- A tej mennyisége korábban elírásból 30 ml volt, a helyes mennyiség 300 ml (a felhasználó tapasztalata szerint). A forrás 20–30 cl (200–300 ml) teljes tejet ír.
+- Forrás: Joël Robuchon krumplipüréje (Bon Appétit Bien Sûr videója, https://www.youtube.com/watch?v=vrzs170Wfbc): 1 kg krumpli (Ratte vagy BF 15), 20–30 cl teljes tej, 250 g vaj, tengeri só.
