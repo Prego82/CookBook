@@ -31,7 +31,7 @@ tags: ["beef", "french", "slow-cook", "wine"]
 A lépések alapja a felhasználó saját receptje. A (videó) jelölésű részek a French Guy Cooking „My Grandma's Beef Bourguignon" videójából és leírásából valók, a felhasználó kérésére beépítve.
 
 1. **Pác, opcionális (videó):** a húst 5–7 cm-es darabokra vágd (főzés közben összemegy), és tedd a felaprított hagymával és sárgarépával egy nagy edénybe. Öntsd rá a bort, és hagyd 1 órát állni (hűtőben, vagy hideg helyiségben szobahőmérsékleten).
-2. **Hús pirítása:** a pácolt húst szűrd le (a pác folyadékát tartsd meg, a lecsepegtetett zöldséget is), itasd szárazra, és sózd. Nagyobb kockákra vágva, adagokban, erős lángon kérgesítsd körbe egy nehéz öntöttvas edényben (a videóban olajon, a nagyi vajat is használt). Szedd ki a húst, a felesleges zsírt öntsd le, de a ragacsos, karamellizált részeket hagyd az edény alján.
+2. **Hús pirítása:** a pácolt húst szűrd le (a pác borát és a pácolt hagymát, sárgarépát tartsd meg a 3. és a 6. lépéshez), itasd szárazra, és sózd. Nagyobb kockákra vágva, adagokban, erős lángon kérgesítsd körbe egy nehéz öntöttvas edényben (a videóban olajon, a nagyi vajat is használt). Szedd ki a húst, a felesleges zsírt öntsd le, de a ragacsos, karamellizált részeket hagyd az edény alján.
 3. **Szalonna és zöldségek:** a szalonnát pirítsd ropogósra, majd add hozzá a felaprított hagymát, sárgarépát, fokhagymát, és dinszteld meg. A fokhagymát elég félig összetörni, nem kell pürésíteni, így a hosszú főzés alatt megszelídül (videó).
 4. **Paradicsompüré:** keverd hozzá, és forgasd át pár percig (ez adja a színt és az umamit).
 5. **Hús vissza, lisztezés (videó):** tedd vissza a húst, szórd meg egy púpos evőkanál liszttel (vagy 1 evőkanál kukoricakeményítővel fél pohár hideg vízben elkeverve), és kevergesd 1 percig. Ha krémesebb, sűrűbb szószt szeretnél, 2 evőkanál is lehet.
@@ -41,7 +41,7 @@ A lépések alapja a felhasználó saját receptje. A (videó) jelölésű rész
    - **Főzőlapon:** alacsony lángon, fedő alatt, kb. 2,5–3 óra (a felhasználó gyakorlata). A videó szerint 4 óra alacsony hőn, az első 3 óra fedő alatt.
    - **Sütőben (videó):** 200 °C-on 2 óra, ellenőrzés, majd újabb 2 óra. Az egy másik helyen elhangzó „4–6 óra" a videó szövegéből nem egyértelmű.
 9. **Köretek (videó):** az utolsó órában elkészítve.
-   - **Gyöngyhagyma:** tedd egy serpenyőbe egy gombnyi vajjal, 2 teáskanál (10 ml) cukorral, és annyi vízzel, hogy félig ellepje. Fedővel vagy közepén lyukas sütőpapírral lefedve 10–15 perc alatt puhul és karamellizálódik, amikor a víz elfő. Ha kés nélkül nem puha, adj hozzá vizet, és főzd tovább. Tedd félre.
+   - **Gyöngyhagyma:** tedd egy serpenyőbe egy gombnyi vajjal, 2 teáskanál (10 ml) cukorral, és annyi vízzel, hogy félig ellepje. Fedővel vagy közepén lyukas sütőpapírral lefedve 10–15 perc alatt puhul és karamellizálódik, amikor a víz elfő. Ha késsel megszúrva még nem puha, adj hozzá vizet, és főzd tovább. Tedd félre.
    - **Gomba:** negyedelve, félbevágva vagy egészben (ha kicsi), kevés marhahúslével lefedve kb. 5 perc.
    - **Szalonna (videó variáció):** ha a szalonnát köretnek sütöd: kb. 2,5 × 0,6 cm-es csíkokra vágva, közepes lángon karamellizálásig, a zsírt öntsd le.
 10. **Befejezés (videó):** a köretek háromnegyedét add a raguhoz egy kocka étcsokoládéval, és főzzétek együtt 30 percig. A tányérokat a maradék köretekkel és friss kakukkfűvel díszítsd. A szósz legyen fényes. Ha nem az, húzd le a tűzről, és forgass bele néhány gombnyi hideg vajat, amíg elolvad.
